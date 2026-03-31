@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version)",
+      "Bash(npm --version)",
+      "Bash(npm create vite@latest . -- --template react-ts)",
+      "Bash(npx --yes create-vite@latest . --template react-ts)",
+      "Bash(npx --yes create-vite@6 . --template react-ts --overwrite)",
+      "Bash(npm init -y)",
+      "Bash(npm install vite@latest @vitejs/plugin-react react react-dom react-router-dom lucide-react)",
+      "Bash(npm install vite @vitejs/plugin-react react react-dom react-router-dom lucide-react)",
+      "Bash(npm install -D typescript @types/react @types/react-dom tailwindcss @tailwindcss/vite)",
+      "Bash(npx vite build)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node node_modules/.bin/vite build)",
+      "Bash(node node_modules/vite/bin/vite.js build)",
+      "Bash(taskkill //f //im node.exe)",
+      "WebFetch(domain:pourmc13546.github.io)",
+      "WebFetch(domain:poursolution.github.io)",
+      "WebFetch(domain:3000-ifrdqc3p8s07rvo456ytp-583b4d74.sandbox.novita.ai)",
+      "Bash(git config user.name)",
+      "Bash(git config user.email)",
+      "Bash(gh auth status)",
+      "Bash(git init)",
+      "Bash(git add -A)",
+      "Bash(git commit:*)",
+      "Bash(git config user.name \"119sukminsuk-coder\")",
+      "Bash(git config user.email \"119sukminsuk-coder@users.noreply.github.com\")"
+    ]
+  }
+}
